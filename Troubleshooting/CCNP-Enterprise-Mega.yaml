@@ -1,0 +1,1025 @@
+annotations: []
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname ISP1
+          !
+          no ip domain lookup
+          ip cef
+          no ipv6 cef
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 4
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: ISP1
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 520
+    y: 40
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname EDGE1
+          !
+          no ip domain lookup
+          ip cef
+          no ipv6 cef
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 4
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: EDGE1
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 320
+    y: 80
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname EDGE2
+          !
+          no ip domain lookup
+          ip cef
+          no ipv6 cef
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 4
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: EDGE2
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 720
+    y: 80
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname CORE1
+          !
+          no ip domain lookup
+          ip cef
+          no ipv6 cef
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 4
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: CORE1
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 320
+    y: 240
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet0/4
+        mac_address: null
+        slot: 4
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname CORE2
+          !
+          no ip domain lookup
+          ip cef
+          no ipv6 cef
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 4
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: CORE2
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 720
+    y: 240
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname DIST1
+          !
+          no ip domain lookup
+          ip routing
+          spanning-tree mode rapid-pvst
+          spanning-tree extend system-id
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 15
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: DIST1
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: 320
+    y: 400
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet1/0
+        mac_address: null
+        slot: 4
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname DIST2
+          !
+          no ip domain lookup
+          ip routing
+          spanning-tree mode rapid-pvst
+          spanning-tree extend system-id
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 15
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: DIST2
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: 720
+    y: 400
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet1/0
+        mac_address: null
+        slot: 4
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname ACC1
+          !
+          no ip domain lookup
+          ip routing
+          spanning-tree mode rapid-pvst
+          spanning-tree extend system-id
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 15
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n7
+    image_definition: null
+    label: ACC1
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: 520
+    y: 560
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet0/2
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet0/3
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet1/0
+        mac_address: null
+        slot: 4
+        type: physical
+      - id: i6
+        label: GigabitEthernet1/1
+        mac_address: null
+        slot: 5
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname BR1-RTR
+          !
+          no ip domain lookup
+          ip cef
+          no ipv6 cef
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 4
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n8
+    image_definition: null
+    label: BR1-RTR
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 40
+    y: 240
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname BR2-RTR
+          !
+          no ip domain lookup
+          ip cef
+          no ipv6 cef
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 4
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n9
+    image_definition: null
+    label: BR2-RTR
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 920
+    y: 240
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname DC-RTR
+          !
+          no ip domain lookup
+          ip cef
+          no ipv6 cef
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 4
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n10
+    image_definition: null
+    label: DC-RTR
+    node_definition: iosv
+    parameters: {}
+    ram: null
+    tags: []
+    x: 160
+    y: 440
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+  - boot_disk_size: null
+    configuration:
+      - name: ios_config.txt
+        content: |-
+          !
+          service timestamps debug datetime msec
+          service timestamps log datetime msec
+          no service password-encryption
+          !
+          hostname DC-SW
+          !
+          no ip domain lookup
+          ip routing
+          spanning-tree mode rapid-pvst
+          spanning-tree extend system-id
+          !
+          enable secret cisco
+          username cisco privilege 15 secret cisco
+          !
+          line con 0
+           logging synchronous
+           exec-timeout 0 0
+          line vty 0 15
+           login local
+           transport input telnet ssh
+          !
+          end
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n11
+    image_definition: null
+    label: DC-SW
+    node_definition: iosvl2
+    parameters: {}
+    ram: null
+    tags: []
+    x: 0
+    y: 560
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet0/0
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet0/1
+        mac_address: null
+        slot: 1
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n12
+    image_definition: null
+    label: PC1
+    node_definition: alpine
+    parameters: {}
+    ram: null
+    tags: []
+    x: 360
+    y: 680
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n13
+    image_definition: null
+    label: PC2
+    node_definition: alpine
+    parameters: {}
+    ram: null
+    tags: []
+    x: 680
+    y: 680
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n14
+    image_definition: null
+    label: PC3
+    node_definition: alpine
+    parameters: {}
+    ram: null
+    tags: []
+    x: -40
+    y: 400
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n15
+    image_definition: null
+    label: PC4
+    node_definition: alpine
+    parameters: {}
+    ram: null
+    tags: []
+    x: 1080
+    y: 360
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n16
+    image_definition: null
+    label: SRV1
+    node_definition: alpine
+    parameters: {}
+    ram: null
+    tags: []
+    x: 0
+    y: 720
+    interfaces:
+      - id: i0
+        label: eth0
+        mac_address: null
+        slot: 0
+        type: physical
+links:
+  - id: l0
+    n1: n1
+    n2: n0
+    i1: i1
+    i2: i1
+    conditioning: {}
+    label: EDGE1-GigabitEthernet0/0<->ISP1-GigabitEthernet0/0
+  - id: l1
+    n1: n2
+    n2: n0
+    i1: i1
+    i2: i2
+    conditioning: {}
+    label: EDGE2-GigabitEthernet0/0<->ISP1-GigabitEthernet0/1
+  - id: l2
+    n1: n1
+    n2: n2
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: EDGE1-GigabitEthernet0/1<->EDGE2-GigabitEthernet0/1
+  - id: l3
+    n1: n1
+    n2: n3
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: EDGE1-GigabitEthernet0/2<->CORE1-GigabitEthernet0/0
+  - id: l4
+    n1: n2
+    n2: n4
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: EDGE2-GigabitEthernet0/2<->CORE2-GigabitEthernet0/0
+  - id: l5
+    n1: n3
+    n2: n4
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: CORE1-GigabitEthernet0/1<->CORE2-GigabitEthernet0/1
+  - id: l6
+    n1: n3
+    n2: n5
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: CORE1-GigabitEthernet0/2<->DIST1-GigabitEthernet0/0
+  - id: l7
+    n1: n4
+    n2: n6
+    i1: i3
+    i2: i1
+    conditioning: {}
+    label: CORE2-GigabitEthernet0/2<->DIST2-GigabitEthernet0/0
+  - id: l8
+    n1: n3
+    n2: n8
+    i1: i4
+    i2: i1
+    conditioning: {}
+    label: CORE1-GigabitEthernet0/3<->BR1-RTR-GigabitEthernet0/0
+  - id: l9
+    n1: n4
+    n2: n9
+    i1: i4
+    i2: i1
+    conditioning: {}
+    label: CORE2-GigabitEthernet0/3<->BR2-RTR-GigabitEthernet0/0
+  - id: l10
+    n1: n3
+    n2: n10
+    i1: i5
+    i2: i1
+    conditioning: {}
+    label: CORE1-GigabitEthernet0/4<->DC-RTR-GigabitEthernet0/0
+  - id: l11
+    n1: n5
+    n2: n6
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: DIST1-GigabitEthernet0/1<->DIST2-GigabitEthernet0/1
+  - id: l12
+    n1: n5
+    n2: n6
+    i1: i3
+    i2: i3
+    conditioning: {}
+    label: DIST1-GigabitEthernet0/2<->DIST2-GigabitEthernet0/2
+  - id: l13
+    n1: n5
+    n2: n7
+    i1: i4
+    i2: i1
+    conditioning: {}
+    label: DIST1-GigabitEthernet0/3<->ACC1-GigabitEthernet0/0
+  - id: l14
+    n1: n5
+    n2: n7
+    i1: i5
+    i2: i2
+    conditioning: {}
+    label: DIST1-GigabitEthernet1/0<->ACC1-GigabitEthernet0/1
+  - id: l15
+    n1: n6
+    n2: n7
+    i1: i4
+    i2: i3
+    conditioning: {}
+    label: DIST2-GigabitEthernet0/3<->ACC1-GigabitEthernet0/2
+  - id: l16
+    n1: n6
+    n2: n7
+    i1: i5
+    i2: i4
+    conditioning: {}
+    label: DIST2-GigabitEthernet1/0<->ACC1-GigabitEthernet0/3
+  - id: l17
+    n1: n7
+    n2: n12
+    i1: i5
+    i2: i0
+    conditioning: {}
+    label: ACC1-GigabitEthernet1/0<->PC1-eth0
+  - id: l18
+    n1: n7
+    n2: n13
+    i1: i6
+    i2: i0
+    conditioning: {}
+    label: ACC1-GigabitEthernet1/1<->PC2-eth0
+  - id: l19
+    n1: n8
+    n2: n14
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: BR1-RTR-GigabitEthernet0/1<->PC3-eth0
+  - id: l20
+    n1: n9
+    n2: n15
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: BR2-RTR-GigabitEthernet0/1<->PC4-eth0
+  - id: l21
+    n1: n10
+    n2: n11
+    i1: i2
+    i2: i1
+    conditioning: {}
+    label: DC-RTR-GigabitEthernet0/1<->DC-SW-GigabitEthernet0/0
+  - id: l22
+    n1: n11
+    n2: n16
+    i1: i2
+    i2: i0
+    conditioning: {}
+    label: DC-SW-GigabitEthernet0/1<->SRV1-eth0
+lab:
+  description: 'CCNP Enterprise mega-lab: HQ + 2 branches + DC + ISP. Bootstrap only
+    — student configures everything else.'
+  notes: |-
+    Console credentials on every IOSv / IOSvL2:
+        username: cisco   password: cisco   enable: cisco
+
+    Regions:
+      - ISP transit  : ISP1 (AS 65000)
+      - HQ           : EDGE1/2, CORE1/2, DIST1/2, ACC1, PC1, PC2  (AS 65001)
+      - Branch 1     : BR1-RTR + PC3
+      - Branch 2     : BR2-RTR + PC4
+      - Data Center  : DC-RTR, DC-SW, SRV1
+
+    Bootstrap configs set hostname, AAA local user, console prefs only.
+    Interfaces, addressing, VLANs, routing, HSRP, BGP, NAT, DHCP — all yours.
+  title: CCNP-Enterprise-Mega
+  version: 0.3.0
